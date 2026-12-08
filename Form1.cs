@@ -1,39 +1,46 @@
-namespace SistemaMecanica_JBS
+namespace Cadastro
 {
     public partial class Form1 : Form
     {
+        string usuarioCorreto = "admin";
+        string senhaCorreta = "12345";
         public Form1()
         {
             InitializeComponent();
-        }
-
-        private void panel1_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
-
-        private void txtSenha_Click(object sender, EventArgs e)
-        {
-
+            txtSenha.UseSystemPasswordChar = true;
+            lblErro.Visible = false;
         }
 
         private void btnEntrar_Click(object sender, EventArgs e)
         {
-            if (txtLogin.Text == "Crolina" && txtSenha.Text == "Crolina")
+            string usuario = txtUsuario.Text;
+            string senha = txtSenha.Text;
+            if (usuario == usuarioCorreto && senha == senhaCorreta)
             {
-             frmMenu frmMenu = new frmMenu();
-             frmMenu.ShowDialog();
-             this.Hide();
-                
+                lblErro.Visible = false;
+
+                this.Hide();
+
+                FrmSistema sistema = new FrmSistema(usuario);
+                sistema.ShowDialog();
+
+                this.Show();
+                txtSenha.Clear();
             }
             else
             {
-                MessageBox.Show("Login e senha incorretos");
-                
+                lblErro.Text = "Usuário ou senha incorretos!";
+                lblErro.Visible = true;
             }
+        
         }
 
-        private void label1_Click(object sender, EventArgs e)
+        private void lblErro_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
         {
 
         }

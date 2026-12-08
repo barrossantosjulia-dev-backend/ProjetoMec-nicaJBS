@@ -1,4 +1,4 @@
-namespace SistemaMecanica_JBS
+namespace Cadastro
 {
     internal static class Program
     {

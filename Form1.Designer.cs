@@ -1,4 +1,4 @@
-﻿namespace SistemaMecanica_JBS
+﻿namespace Cadastro
 {
     partial class Form1
     {
@@ -28,123 +28,142 @@
         /// </summary>
         private void InitializeComponent()
         {
-            btnEntrar = new Button();
-            lblLogin = new Label();
-            lblSenha = new Label();
-            label3 = new Label();
-            txtLogin = new TextBox();
-            panel1 = new Panel();
             label1 = new Label();
+            lblUsuario = new Label();
+            lblSenha = new Label();
+            btnEntrar = new Button();
+            chkMostrarSenha = new CheckBox();
+            txtUsuario = new TextBox();
             txtSenha = new TextBox();
-            panel1.SuspendLayout();
+            lblTitulo = new Label();
+            lblErro = new Label();
             SuspendLayout();
             // 
-            // btnEntrar
+            // label1
             // 
-            btnEntrar.BackColor = Color.MediumTurquoise;
-            btnEntrar.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnEntrar.Location = new Point(155, 326);
-            btnEntrar.Name = "btnEntrar";
-            btnEntrar.Size = new Size(145, 35);
-            btnEntrar.TabIndex = 0;
-            btnEntrar.Text = "Entrar";
-            btnEntrar.UseVisualStyleBackColor = false;
-            btnEntrar.Click += btnEntrar_Click;
+            label1.AutoSize = true;
+            label1.Location = new Point(162, 40);
+            label1.Name = "label1";
+            label1.Size = new Size(0, 15);
+            label1.TabIndex = 0;
             // 
-            // lblLogin
+            // lblUsuario
             // 
-            lblLogin.AutoSize = true;
-            lblLogin.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblLogin.Location = new Point(47, 164);
-            lblLogin.Name = "lblLogin";
-            lblLogin.Size = new Size(40, 15);
-            lblLogin.TabIndex = 1;
-            lblLogin.Text = "Login:";
+            lblUsuario.AutoSize = true;
+            lblUsuario.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblUsuario.ForeColor = SystemColors.ControlLightLight;
+            lblUsuario.Location = new Point(103, 132);
+            lblUsuario.Name = "lblUsuario";
+            lblUsuario.Size = new Size(52, 15);
+            lblUsuario.TabIndex = 1;
+            lblUsuario.Text = "Usuário:";
             // 
             // lblSenha
             // 
             lblSenha.AutoSize = true;
             lblSenha.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblSenha.Location = new Point(47, 235);
+            lblSenha.ForeColor = SystemColors.ControlLightLight;
+            lblSenha.Location = new Point(103, 228);
             lblSenha.Name = "lblSenha";
             lblSenha.Size = new Size(44, 15);
             lblSenha.TabIndex = 2;
             lblSenha.Text = "Senha:";
-            lblSenha.Click += txtSenha_Click;
             // 
-            // label3
+            // btnEntrar
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(395, 249);
-            label3.Name = "label3";
-            label3.Size = new Size(0, 15);
-            label3.TabIndex = 3;
+            btnEntrar.BackColor = Color.DarkTurquoise;
+            btnEntrar.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnEntrar.ForeColor = SystemColors.ControlLightLight;
+            btnEntrar.Location = new Point(103, 338);
+            btnEntrar.Name = "btnEntrar";
+            btnEntrar.Size = new Size(364, 35);
+            btnEntrar.TabIndex = 3;
+            btnEntrar.Text = "Entrar";
+            btnEntrar.UseVisualStyleBackColor = false;
+            btnEntrar.Click += btnEntrar_Click;
             // 
-            // txtLogin
+            // chkMostrarSenha
             // 
-            txtLogin.Location = new Point(95, 164);
-            txtLogin.Name = "txtLogin";
-            txtLogin.Size = new Size(309, 23);
-            txtLogin.TabIndex = 6;
+            chkMostrarSenha.AutoSize = true;
+            chkMostrarSenha.ForeColor = SystemColors.ControlLightLight;
+            chkMostrarSenha.Location = new Point(103, 289);
+            chkMostrarSenha.Name = "chkMostrarSenha";
+            chkMostrarSenha.Size = new Size(101, 19);
+            chkMostrarSenha.TabIndex = 4;
+            chkMostrarSenha.Text = "Mostrar senha";
+            chkMostrarSenha.UseVisualStyleBackColor = true;
             // 
-            // panel1
+            // txtUsuario
             // 
-            panel1.BackColor = Color.Gold;
-            panel1.Controls.Add(label1);
-            panel1.Controls.Add(txtLogin);
-            panel1.Controls.Add(txtSenha);
-            panel1.Controls.Add(lblSenha);
-            panel1.Controls.Add(btnEntrar);
-            panel1.Controls.Add(lblLogin);
-            panel1.Location = new Point(160, 58);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(451, 455);
-            panel1.TabIndex = 7;
-            panel1.Paint += panel1_Paint;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(172, 105);
-            label1.Name = "label1";
-            label1.Size = new Size(137, 32);
-            label1.TabIndex = 7;
-            label1.Text = "MotorTech";
-            label1.Click += label1_Click;
+            txtUsuario.Location = new Point(103, 150);
+            txtUsuario.Name = "txtUsuario";
+            txtUsuario.Size = new Size(364, 23);
+            txtUsuario.TabIndex = 5;
             // 
             // txtSenha
             // 
-            txtSenha.Location = new Point(95, 232);
+            txtSenha.Location = new Point(103, 246);
             txtSenha.Name = "txtSenha";
-            txtSenha.Size = new Size(309, 23);
-            txtSenha.TabIndex = 5;
+            txtSenha.Size = new Size(364, 23);
+            txtSenha.TabIndex = 6;
+            txtSenha.UseSystemPasswordChar = true;
+            // 
+            // lblTitulo
+            // 
+            lblTitulo.AutoSize = true;
+            lblTitulo.Font = new Font("Segoe UI Semibold", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTitulo.ForeColor = SystemColors.ControlLightLight;
+            lblTitulo.Location = new Point(162, 62);
+            lblTitulo.Name = "lblTitulo";
+            lblTitulo.Size = new Size(242, 37);
+            lblTitulo.TabIndex = 7;
+            lblTitulo.Text = "Acesso ao Sistema";
+            lblTitulo.TextAlign = ContentAlignment.TopCenter;
+            // 
+            // lblErro
+            // 
+            lblErro.AutoSize = true;
+            lblErro.ForeColor = Color.Red;
+            lblErro.Location = new Point(203, 402);
+            lblErro.Name = "lblErro";
+            lblErro.Size = new Size(157, 15);
+            lblErro.TabIndex = 8;
+            lblErro.Text = "Usuário ou senha incorretos!";
+            lblErro.Visible = false;
+            lblErro.Click += lblErro_Click;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.Cornsilk;
-            ClientSize = new Size(800, 573);
-            Controls.Add(panel1);
-            Controls.Add(label3);
+            BackColor = Color.CornflowerBlue;
+            ClientSize = new Size(800, 450);
+            Controls.Add(lblErro);
+            Controls.Add(lblTitulo);
+            Controls.Add(txtSenha);
+            Controls.Add(txtUsuario);
+            Controls.Add(chkMostrarSenha);
+            Controls.Add(btnEntrar);
+            Controls.Add(lblSenha);
+            Controls.Add(lblUsuario);
+            Controls.Add(label1);
             Name = "Form1";
-            Text = "Form1";
-            panel1.ResumeLayout(false);
-            panel1.PerformLayout();
+            Text = "Login";
+            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private Button btnEntrar;
-        private Label lblLogin;
-        private Label lblSenha;
-        private Label label3;
-        private TextBox txtLogin;
-        private Panel panel1;
-        private TextBox txtSenha;
         private Label label1;
+        private Label lblUsuario;
+        private Label lblSenha;
+        private Button btnEntrar;
+        private CheckBox chkMostrarSenha;
+        private TextBox txtUsuario;
+        private TextBox txtSenha;
+        private Label lblTitulo;
+        private Label lblErro;
     }
 }
