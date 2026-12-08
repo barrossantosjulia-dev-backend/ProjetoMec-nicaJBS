@@ -19,10 +19,11 @@ namespace SistemaMecanica_JBS
 
         private void btnEntrar_Click(object sender, EventArgs e)
         {
-            if (txtLogin.Text == "Be" && txtSenha.Text == "Ar")
+            if (txtLogin.Text == "Crolina" && txtSenha.Text == "Crolina")
             {
-             frmMenu frmMenu= new frmMenu();
+             frmMenu frmMenu = new frmMenu();
              frmMenu.ShowDialog();
+             this.Hide();
                 
             }
             else

@@ -29,13 +29,13 @@
         private void InitializeComponent()
         {
             btnEntrar = new Button();
-            txtLogin = new Label();
-            txtSenha = new Label();
+            lblLogin = new Label();
+            lblSenha = new Label();
             label3 = new Label();
-            textBox1 = new TextBox();
+            txtLogin = new TextBox();
             panel1 = new Panel();
             label1 = new Label();
-            textBox2 = new TextBox();
+            txtSenha = new TextBox();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -51,26 +51,26 @@
             btnEntrar.UseVisualStyleBackColor = false;
             btnEntrar.Click += btnEntrar_Click;
             // 
-            // txtLogin
+            // lblLogin
             // 
-            txtLogin.AutoSize = true;
-            txtLogin.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtLogin.Location = new Point(47, 164);
-            txtLogin.Name = "txtLogin";
-            txtLogin.Size = new Size(40, 15);
-            txtLogin.TabIndex = 1;
-            txtLogin.Text = "Login:";
+            lblLogin.AutoSize = true;
+            lblLogin.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblLogin.Location = new Point(47, 164);
+            lblLogin.Name = "lblLogin";
+            lblLogin.Size = new Size(40, 15);
+            lblLogin.TabIndex = 1;
+            lblLogin.Text = "Login:";
             // 
-            // txtSenha
+            // lblSenha
             // 
-            txtSenha.AutoSize = true;
-            txtSenha.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtSenha.Location = new Point(47, 235);
-            txtSenha.Name = "txtSenha";
-            txtSenha.Size = new Size(44, 15);
-            txtSenha.TabIndex = 2;
-            txtSenha.Text = "Senha:";
-            txtSenha.Click += txtSenha_Click;
+            lblSenha.AutoSize = true;
+            lblSenha.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSenha.Location = new Point(47, 235);
+            lblSenha.Name = "lblSenha";
+            lblSenha.Size = new Size(44, 15);
+            lblSenha.TabIndex = 2;
+            lblSenha.Text = "Senha:";
+            lblSenha.Click += txtSenha_Click;
             // 
             // label3
             // 
@@ -80,22 +80,22 @@
             label3.Size = new Size(0, 15);
             label3.TabIndex = 3;
             // 
-            // textBox1
+            // txtLogin
             // 
-            textBox1.Location = new Point(95, 164);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(309, 23);
-            textBox1.TabIndex = 6;
+            txtLogin.Location = new Point(95, 164);
+            txtLogin.Name = "txtLogin";
+            txtLogin.Size = new Size(309, 23);
+            txtLogin.TabIndex = 6;
             // 
             // panel1
             // 
             panel1.BackColor = Color.Gold;
             panel1.Controls.Add(label1);
-            panel1.Controls.Add(textBox1);
-            panel1.Controls.Add(textBox2);
-            panel1.Controls.Add(txtSenha);
-            panel1.Controls.Add(btnEntrar);
             panel1.Controls.Add(txtLogin);
+            panel1.Controls.Add(txtSenha);
+            panel1.Controls.Add(lblSenha);
+            panel1.Controls.Add(btnEntrar);
+            panel1.Controls.Add(lblLogin);
             panel1.Location = new Point(160, 58);
             panel1.Name = "panel1";
             panel1.Size = new Size(451, 455);
@@ -113,12 +113,12 @@
             label1.Text = "MotorTech";
             label1.Click += label1_Click;
             // 
-            // textBox2
+            // txtSenha
             // 
-            textBox2.Location = new Point(95, 232);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(309, 23);
-            textBox2.TabIndex = 5;
+            txtSenha.Location = new Point(95, 232);
+            txtSenha.Name = "txtSenha";
+            txtSenha.Size = new Size(309, 23);
+            txtSenha.TabIndex = 5;
             // 
             // Form1
             // 
@@ -139,12 +139,12 @@
         #endregion
 
         private Button btnEntrar;
-        private Label txtLogin;
-        private Label txtSenha;
+        private Label lblLogin;
+        private Label lblSenha;
         private Label label3;
-        private TextBox textBox1;
+        private TextBox txtLogin;
         private Panel panel1;
-        private TextBox textBox2;
+        private TextBox txtSenha;
         private Label label1;
     }
 }
